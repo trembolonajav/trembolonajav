@@ -1,10 +1,9 @@
-# Gabriel Augustus Gomes de Amorim
+# Olá, eu sou Gabriel Augustus Gomes de Amorim 👋
 
-**Infraestrutura de TI, Sistemas e Automação**
+**Analista de TI | Infraestrutura, Sistemas e Automação**
 
-Atuo no setor extrajudicial com administração de servidores Windows, redes, suporte técnico e automação de rotinas. Meu foco é manter os sistemas do cartório confiáveis e simplificar o trabalho de quem usa esses sistemas no dia a dia.
-
-📍 Goiânia, GO, Brasil
+- 🏛️ Trabalho com tecnologia em um cartório em Goiânia, GO.
+- 💬 Podemos conversar sobre infraestrutura Windows, redes, automação com PowerShell e desenvolvimento web.
 
 ## Tecnologias e ferramentas
 
