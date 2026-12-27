@@ -4,8 +4,6 @@
 
 Atuo no setor extrajudicial com administração de servidores Windows, redes, suporte técnico e automação de rotinas. Meu foco é manter os sistemas do cartório confiáveis e simplificar o trabalho de quem usa esses sistemas no dia a dia.
 
-Tenho interesse em desenvolvimento de software, DevOps e transformação digital no setor cartorário.
-
 📍 Goiânia, GO, Brasil
 
 ## Tecnologias e ferramentas
