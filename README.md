@@ -1,9 +1,10 @@
-# Olá, eu sou Gabriel Augustus Gomes de Amorim 👋
+# Olá, eu sou Gabriel Augustus Gomes de Amorim
 
 **Analista de TI | Infraestrutura, Sistemas e Automação**
 
-- 🏛️ Trabalho com tecnologia em um cartório em Goiânia, GO.
-- 💬 Podemos conversar sobre infraestrutura Windows, redes, automação com PowerShell e desenvolvimento web.
+Trabalho no **Cartório Índio Artiaga** com infraestrutura de TI, administração de sistemas e automação. Meu foco é simplificar processos no setor extrajudicial e manter os sistemas confiáveis.
+
+📍 Goiânia, GO, Brasil
 
 ## Tecnologias e ferramentas
 
